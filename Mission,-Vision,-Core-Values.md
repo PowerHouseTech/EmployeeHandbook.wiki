@@ -8,7 +8,7 @@
 
 #Values#
 
-*Always be curious
+####Always be curious####
 *Ask questions
 *Work hard and stay focused on the details
 *Do what you do well
