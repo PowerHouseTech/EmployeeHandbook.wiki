@@ -4,16 +4,14 @@
 
 #Vision Statement##
 
-####Disrupt the local technology scene by creating an all female development team who are skilled, focused, and passionate about technology and who aggressively seek new experiences that drive long term careers while building amazing products for clients and the community.###
+####Disrupt the local technology scene by creating a female development team who are skilled, focused, and passionate about technology and who aggressively seek new experiences that drive long term careers while building amazing products for clients and the community.###
 
 #Values#
 
-####Always be curious#
-####Ask questions####
-####Work hard and stay focused on the details####
-####Do what you do well everyday####
-####Say what you mean and mean what you say####
-####People are inherently good####
-####There are trees and there are forests.  Be aware of both perspectives.####
-####Be unafraid####
+- Be unafraid and question everything
+- Always be curious and keep learning
+- Be confident to say what you mean and mean what you say
+- Work hard but know what work life balance means to you
+- People are inherently good so treat them that way
+- There are trees and there are forests.  Be aware of of both perspectives.
 
