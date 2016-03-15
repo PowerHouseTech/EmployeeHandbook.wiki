@@ -4,7 +4,7 @@
  
 Power House Tech is a full-service eCommerce agency with a primary responsibility to its clients. Power House Tech’s clients rely on Power House Tech employees to provide the highest quality services in a timely and cost-effective manner. Power House Tech’s mission statement and core values, and its daily operations focus on meeting this responsibility. In all its dealings, Power House Tech will strive to be friendly and courteous, as well as compassionate towards its clients. 
 
-####Our Integrity#### 
+####Our Integrity###
 
 To achieve the goal of providing the highest quality of services to clients, Power House Tech requires complete honesty and integrity in everything. Power House Tech’s code of conduct expressly covers the work-related actions of all its employees, officers and directors. Clients, employees, suppliers, and shareholders of Power House Tech, as well as the general public, can depend upon Power House Tech’s word and character. It is a violation of Power House Tech policies for any employee, officer, or director to take unfair advantage of anyone through manipulation, concealment, abuse of privileged information, misrepresentation of material facts, or any other unfair action deemed so by Power House Tech. 
 
