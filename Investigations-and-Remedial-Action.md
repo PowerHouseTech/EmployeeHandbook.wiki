@@ -1,4 +1,5 @@
 If an employee has been discriminated against, harassed by another employee, including any management employee, or who has witnessed such conduct, the employee has a responsibility to bring the issue to the employee’s immediate Manager, the Director of Human Resources, or to any member of management. When possible, Power House Tech encourages individuals who believe they are being subjected to such conduct to promptly advise the offender that the behavior is unwelcome and request that it be discontinued. Often this action alone will resolve the problem. Power House Tech encourages the prompt reporting of complaints or concerns so that a rapid and constructive action can be taken. 
+
 Employees may report discrimination or harassment to the Director of Human Resources or any member of management if the Employee’s immediate Manager is the subject of the report and he or she is uncomfortable reporting the harassment to the immediate Manager. Similarly, employees may report discrimination or harassment to his or her immediate Manager or any member of management if the Director of Human Resources is the subject of the report and he or she is uncomfortable reporting the harassment to the Director of Human Resources. 
 All members of management who receive a report or complaint relating to alleged discrimination and/or harassment must inform the Director of Human Resources or, if the Human Resource Manager is the subject of the report, the Chief Operating Officer immediately. In the absence of the COO, the Chief Executive Officer must be informed immediately. 
 
@@ -12,7 +13,7 @@ Retaliation against an individual for reporting harassment and/or discrimination
 
 Retaliation or discrimination against an employee for reporting or complaining about harassment and/or discrimination is prohibited. However, false accusations of harassment and/or discrimination may have serious effects on innocent individuals and will not be tolerated. Making false accusations is a form of misconduct and may result in serious impairment of our efforts to administer this policy properly and effectively for the benefit of all employees. Accordingly, such misconduct may result in disciplinary action, up to, and including termination, in the sole discretion of Power House Tech. 
 
-####Investigations #
+####Investigations#
 
 Power House Tech will take the necessary steps to promptly and impartially initiate an investigation of a discrimination and/or harassment claim. Once a resolution of a complaint is reached, Power House Tech will then communicate its findings to the employee and only those who have a need for the information. Cooperation is expected with investigations. 
 
