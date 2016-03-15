@@ -23,7 +23,9 @@ To apply these principles, Power House Tech relies upon each employee’s good j
 
 When the Code of Conduct and/or Employee Handbook does not directly address a question about conduct, you are encouraged to ask these basic questions: 
 
-- Does this action compromise personal ethics? Would the reputation of Power House Tech be damaged by this action? - Would it be uncomfortable explaining this action to a spouse, parents, friends, and/or colleagues? 
+- Does this action compromise personal ethics? Would the reputation of Power House Tech be damaged by this action? 
+
+- Would it be uncomfortable explaining this action to a spouse, parents, friends, and/or colleagues? 
 
 If the answer to any of these questions is “yes,” then the action may fail to conform to Power House Tech’s Code of Conduct. Employees who observe such behavior in others are expected to report the activity to their Manager or Director of Human Resources. 
 
