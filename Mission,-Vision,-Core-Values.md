@@ -1,10 +1,10 @@
 #Mission Statement#
 
-####Our mission is to create the ultimate culture of growth and learning that develops excellent talent who can harness their passion to build the best solutions possible for our clients.###
+####Our mission is to create the ultimate culture of growth and learning that develops excellent talent who can harness their passion to build the best solutions possible for our partners and clients.###
 
 #Vision Statement##
 
-####Disrupt the local technology scene by creating a female development team who are skilled, focused, and passionate about technology and who aggressively seek new experiences that drive long term careers while building amazing products for clients and the community.###
+####Disrupt the local technology scene by creating a female development team who is skilled, focused, and passionate about technology and who aggressively seek new experiences that drive long term careers while building amazing products for partners, clients, and the community.###
 
 #Values#
 
