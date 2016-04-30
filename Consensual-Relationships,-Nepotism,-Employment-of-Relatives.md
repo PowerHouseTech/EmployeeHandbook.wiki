@@ -4,4 +4,4 @@ PowerHouse wants to ensure that corporate practices do not create situations suc
 
 If employees are currently in a dating relationship, are close relatives or members of the same household and if one party is in a management position, the person in the management position is required to inform the other employee’s Manager and the Human Resources representative of the relationship. 
 
-Power House Tech reserves the right to apply this policy to situations where there is a conflict or the potential for conflict because of the relationship between employees, even if there is no direct-reporting relationship or Manager involved. 
+PowerHouse reserves the right to apply this policy to situations where there is a conflict or the potential for conflict because of the relationship between employees, even if there is no direct-reporting relationship or Manager involved. 
