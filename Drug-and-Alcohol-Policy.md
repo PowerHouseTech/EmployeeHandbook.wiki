@@ -1,5 +1,3 @@
-#Policy#
-
 PowerHouse has a strong commitment to its employees to provide a safe work environment and to promote
 high standards of employee health and wellness. PowerHouse also has a strong commitment to give its
 partners and clients the best possible products and services. Consistent with the spirit and intent of this commitment, PowerHouse has established a comprehensive policy regarding drug and alcohol abuse. This policy is
